@@ -5,23 +5,23 @@
 class AiDevContainer < Formula
   desc "AI-safe development containers with devcontainer.json support"
   homepage "https://github.com/grahambrooks/ai-dev-container"
-  version "2026.11.1"
+  version "2026.12.3"
   license "MIT"
 
   depends_on "docker" => :optional
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/grahambrooks/ai-dev-container/releases/download/v2026.11.1/ai-dev-container_darwin_amd64.tar.gz"
-      sha256 "ada4deb68810aeb5aaa82eb510ecf14684baf6559ede4197c09a12ec59c0991b"
+      url "https://github.com/grahambrooks/ai-dev-container/releases/download/v2026.12.3/ai-dev-container_darwin_amd64.tar.gz"
+      sha256 "b71950fc0402e8ec2e294f2bba7e586d2447044fa9a157061baea3e58d93ab18"
 
       define_method(:install) do
         bin.install "devc"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/grahambrooks/ai-dev-container/releases/download/v2026.11.1/ai-dev-container_darwin_arm64.tar.gz"
-      sha256 "d6ba7ea15fee0c5a5fb0bb50ef286c69083acc2ef973355cc8a93cd548b64e4f"
+      url "https://github.com/grahambrooks/ai-dev-container/releases/download/v2026.12.3/ai-dev-container_darwin_arm64.tar.gz"
+      sha256 "09719c48146b7227e1fb92f160c84abe61cc8f13eda7203c43a9763a24044b26"
 
       define_method(:install) do
         bin.install "devc"
@@ -31,15 +31,15 @@ class AiDevContainer < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/grahambrooks/ai-dev-container/releases/download/v2026.11.1/ai-dev-container_linux_amd64.tar.gz"
-      sha256 "de8e823061671458933a73e4cc5d9424dc7105da9bef246321ff296220c1bf2c"
+      url "https://github.com/grahambrooks/ai-dev-container/releases/download/v2026.12.3/ai-dev-container_linux_amd64.tar.gz"
+      sha256 "3fb4c9332233901a706436aee57a7e70118140b0fac24b384e5e371867c3e031"
       define_method(:install) do
         bin.install "devc"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/grahambrooks/ai-dev-container/releases/download/v2026.11.1/ai-dev-container_linux_arm64.tar.gz"
-      sha256 "01808b206498cba842cfb526b0ac7c56948582e7be25e9bf74b3d6dfabeec6e5"
+      url "https://github.com/grahambrooks/ai-dev-container/releases/download/v2026.12.3/ai-dev-container_linux_arm64.tar.gz"
+      sha256 "63d2239d523294a575759b1b82484af3fad61e2fcd23d42c95c8a3099ce3b95f"
       define_method(:install) do
         bin.install "devc"
       end
